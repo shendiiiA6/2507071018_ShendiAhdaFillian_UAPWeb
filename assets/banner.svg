@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <title>Banner Tech Fest Ilkom</title>
+  <rect width="1200" height="300" fill="#12263f"/>
+  <g fill="#1c3a5e">
+    <circle cx="40" cy="40" r="3"/><circle cx="80" cy="40" r="3"/><circle cx="120" cy="40" r="3"/><circle cx="160" cy="40" r="3"/><circle cx="200" cy="40" r="3"/><circle cx="240" cy="40" r="3"/><circle cx="280" cy="40" r="3"/><circle cx="320" cy="40" r="3"/><circle cx="360" cy="40" r="3"/><circle cx="400" cy="40" r="3"/><circle cx="440" cy="40" r="3"/><circle cx="480" cy="40" r="3"/><circle cx="520" cy="40" r="3"/><circle cx="560" cy="40" r="3"/><circle cx="600" cy="40" r="3"/><circle cx="640" cy="40" r="3"/><circle cx="680" cy="40" r="3"/><circle cx="720" cy="40" r="3"/>
+    <circle cx="40" cy="260" r="3"/><circle cx="80" cy="260" r="3"/><circle cx="120" cy="260" r="3"/><circle cx="160" cy="260" r="3"/><circle cx="200" cy="260" r="3"/><circle cx="240" cy="260" r="3"/><circle cx="280" cy="260" r="3"/><circle cx="320" cy="260" r="3"/><circle cx="360" cy="260" r="3"/><circle cx="400" cy="260" r="3"/><circle cx="440" cy="260" r="3"/><circle cx="480" cy="260" r="3"/><circle cx="520" cy="260" r="3"/><circle cx="560" cy="260" r="3"/><circle cx="600" cy="260" r="3"/><circle cx="640" cy="260" r="3"/><circle cx="680" cy="260" r="3"/><circle cx="720" cy="260" r="3"/>
+  </g>
+  <text x="60" y="100" font-family="Verdana, Arial, sans-serif" font-size="16" letter-spacing="3" fill="#f2a900">SEMINAR &amp; WORKSHOP TEKNOLOGI</text>
+  <text x="60" y="168" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="bold" fill="#f5f1e8">Tech Fest Ilkom</text>
+  <text x="60" y="212" font-family="Verdana, Arial, sans-serif" font-size="18" fill="#c9d3df">Himpunan Mahasiswa Jurusan Ilmu Komputer</text>
+
+  <!-- tiket -->
+  <path d="M820 56h300a10 10 0 0 1 10 10v50a18 18 0 0 0 0 36v26a18 18 0 0 0 0 36v10a10 10 0 0 1-10 10H820a10 10 0 0 1-10-10v-10a18 18 0 0 0 0-36v-26a18 18 0 0 0 0-36V66a10 10 0 0 1 10-10z" fill="#f2a900"/>
+  <line x1="990" y1="72" x2="990" y2="228" stroke="#12263f" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="840" y="108" font-family="Verdana, Arial, sans-serif" font-size="13" letter-spacing="2" fill="#12263f">TIKET PESERTA</text>
+  <text x="840" y="156" font-family="Consolas, 'Courier New', monospace" font-size="24" font-weight="bold" fill="#12263f">EVT-REG-02</text>
+  <text x="840" y="190" font-family="Verdana, Arial, sans-serif" font-size="14" fill="#12263f">2 hari · 4 sesi</text>
+  <text x="840" y="214" font-family="Verdana, Arial, sans-serif" font-size="14" fill="#12263f">Aula Gedung G</text>
+  <g fill="#12263f">
+    <rect x="1010" y="84" width="4" height="96"/><rect x="1020" y="84" width="8" height="96"/><rect x="1034" y="84" width="3" height="96"/><rect x="1043" y="84" width="6" height="96"/><rect x="1055" y="84" width="4" height="96"/><rect x="1065" y="84" width="9" height="96"/><rect x="1080" y="84" width="3" height="96"/><rect x="1089" y="84" width="6" height="96"/>
+  </g>
+  <text x="1010" y="206" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#12263f">ADMIT ONE</text>
+</svg>
